@@ -1,3 +1,5 @@
+# Database Schema for mongoDB
+
 ![dbDiagram](https://i.imgur.com/dchXO8F.png)
 
 ## Users
