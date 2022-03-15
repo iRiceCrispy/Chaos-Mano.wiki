@@ -1,9 +1,19 @@
-## Splash page
+## Splash page (GET /)
 
-## Dashboard page
+![splash](./images/wireframe/splash.png)
 
-## Party modal
+## Dashboard page (GET /)
 
-## Drops page
+![dashboard](./images/wireframe/dashboard.png)
 
-## Drops/id page
+## Party modal (GET /)
+
+![party-modal](./images/wireframe/party-modal.png)
+
+## Drops page (GET /drops)
+
+![drops](./images/wireframe/drops.png)
+
+## Drops/:id page (GET /drops/:id)
+
+![drops/id](./images/wireframe/drops-id.png)
