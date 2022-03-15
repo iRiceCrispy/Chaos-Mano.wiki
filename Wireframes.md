@@ -1,19 +1,29 @@
-## Splash page (GET /)
+## Splash page
 
 ![splash](./images/wireframe/splash.png)
 
-## Dashboard page (GET /)
+* `GET /`
+
+## Dashboard page
 
 ![dashboard](./images/wireframe/dashboard.png)
 
-## Party modal (GET /)
+* `GET /`
+
+## Party modal
 
 ![party-modal](./images/wireframe/party-modal.png)
 
-## Drops page (GET /drops)
+* `GET /`
+
+## Drops page
 
 ![drops](./images/wireframe/drops.png)
 
-## Drops/:id page (GET /drops/:id)
+* `GET /drops`
+
+## Individual drops page
 
 ![drops/id](./images/wireframe/drops-id.png)
+
+* `GET /drops/:id`
