@@ -4,10 +4,10 @@
 * A logged in user can log out of their account.
 * A demo user can try out the website functionalities without an account.
 
-## Parties (CRUD)
+## Parties (CRUD) MVP*
 * Users can create, view, update, and delete parties.
 
-## Drops (CRUD)
+## Drops (CRUD) MVP*
 * Users can view drops they are apart of.
 * Users can create, update, and delete drops with restrictions:
   *  Users can ONLY create or delete drops if they are the party leader.
