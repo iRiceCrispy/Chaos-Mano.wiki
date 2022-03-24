@@ -27,7 +27,11 @@ As a party member (user in a party, but not the party leader),
 
 * R: I want to be able to view all the drops that I am a part of so that I can see their status.
 
-## Sales
+
+***
+## Future Implantations:
+
+### Sales
 As a a party leader,
 
 * C: I want to be able to mark a drop listing as sold and input the sale price of the drop so that calculations can be made for me.
@@ -41,7 +45,7 @@ As a party member,
 * R: I want to be able to see all sales of drops that I am apart of so that I can see how much money I have made.
 
 
-## Payments
+### Payments
 As a party leader,
 
 * C: For drops that have been successfully marked as sold, I want to be able to mark each party member as paid once I have paid them in-game.
