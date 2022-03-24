@@ -13,13 +13,16 @@
   *  Users can ONLY create or delete drops if they are the party leader.
   *  Users can only update drops if they are the party leader AND if the drop is still pending (not marked as sold yet).
 
-## Sales (CURD)
+***
+## Future Implementations:
+
+### Sales (CURD)
 * Users can view sales of drops they are apart of.
 * Users can create, update, and delete sales with restrictions:
   *  Users can ONLY create or delete sales if they are the party leader.
   *  Users can only update sales if they are the party leader AND the if sale is still pending (no party members has been marked as paid yet).
 
-## Payments (CRD)
+### Payments (CRD)
 * Users can view payments of sales they are apart of.
 * Users can create, and delete drops with restrictions:
   *  Users can ONLY create or delete drops if they are the party leader.
